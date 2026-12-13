@@ -18,7 +18,7 @@ Abra `index.html` no navegador, ou a versão ao vivo no GitHub Pages.
 python3 testar_central.py
 ```
 
-Confere as 11 demos ligadas, sem duplicar, com viewport pra celular.
+Confere as 11 demos + as 7 novidades dos repositórios 105 a 111 (detector de senha vazada, backup criptografado, monitor Wi-Fi, monitor do corpo, Terra em medidas, organizador de abas e cofre de senhas Fortaleza), sem duplicar, contagem em 111 repositórios, com viewport pra celular.
 
 ## 🎓 Aberto para estudantes e universidades
 
