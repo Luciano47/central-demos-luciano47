@@ -5,6 +5,10 @@ jogo de Carnaval RPG, planilha bancária, doces e salgados, suíte de
 segurança, Fortaleza, proteção anti SQL Injection, analisador PHP,
 calculadora de buraco negro, blog, exercício HTML/CSS e página pessoal.
 
+Novidades 112 a 115: Morfeu / servidor-internet (teste 1000/1000),
+Escudo Energia (100/100), Escudo Anti-Hacker (100/100) e Guardião
+dos Programas (100/100) — total de 115 repositórios.
+
 Funciona no celular (Android e iOS), no Linux e no Windows, direto no
 navegador, sem instalar nada.
 
@@ -15,10 +19,10 @@ Abra `index.html` no navegador, ou a versão ao vivo no GitHub Pages.
 ## Teste de prova
 
 ```bash
-python3 testar_central.py
+python3 testar_100.py
 ```
 
-Confere as 11 demos + as 7 novidades dos repositórios 105 a 111 (detector de senha vazada, backup criptografado, monitor Wi-Fi, monitor do corpo, Terra em medidas, organizador de abas e cofre de senhas Fortaleza), sem duplicar, contagem em 111 repositórios, com viewport pra celular.
+Confere 100/100: as 11 demos, os repositórios 105 a 111 e as novidades 112 a 115 (Morfeu, Escudo Energia, Escudo Anti-Hacker e Guardião dos Programas), sem duplicar links, contagem em 115 repositórios, com viewport pra celular.
 
 ## 🎓 Aberto para estudantes e universidades
 
