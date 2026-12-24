@@ -32,3 +32,7 @@ bem-vindos.
 ## Licença
 
 MIT — Copyright (c) 2026 Luciano Alves Bucci
+
+## 🧱 Atualização — 166 repositórios
+
+Novidades 157 a 166: [mosca-firewall-casa](https://github.com/Luciano47/mosca-firewall-casa), [mosca-firewall-empresa](https://github.com/Luciano47/mosca-firewall-empresa), [mosca-firewall-nuvem](https://github.com/Luciano47/mosca-firewall-nuvem), [mosca-firewall-celular](https://github.com/Luciano47/mosca-firewall-celular), [mosca-firewall-iot](https://github.com/Luciano47/mosca-firewall-iot), [mosca-firewall-escola](https://github.com/Luciano47/mosca-firewall-escola), [mosca-firewall-hospital](https://github.com/Luciano47/mosca-firewall-hospital), [mosca-firewall-loja](https://github.com/Luciano47/mosca-firewall-loja), [mosca-firewall-servidor](https://github.com/Luciano47/mosca-firewall-servidor) e [mosca-firewall-wifi](https://github.com/Luciano47/mosca-firewall-wifi) — cards 157 a 166 no `index.html` e no `docs/index.html`. Total real: **166 repositórios públicos**.
